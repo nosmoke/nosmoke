@@ -35,6 +35,7 @@ A Hebrew companion web app for Swords & Wizardry (חרבות וכשפים) group
 
 [![Windows app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.windows&prefix=v&label=Windows%20app&color=orange)](https://github.com/nosmoke/video-library-manager/releases/latest)
 [![Website version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.web&prefix=v&label=website&color=orange)](https://video-library-manager.web.app)
+[![Release date](https://img.shields.io/github/release-date/nosmoke/video-library-manager?label=released)](https://github.com/nosmoke/video-library-manager/releases/latest)
 
 A Windows app and a website for organizing your own movies, series and other videos. The video files stay on your drives.
 
