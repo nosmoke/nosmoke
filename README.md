@@ -1,6 +1,6 @@
 # My projects
 
-Three apps I built with Claude's help. The version badges and download links always show the latest release.
+Apps I built with Claude's help. The version badges and download links always show the latest release.
 
 ## <img src="https://raw.githubusercontent.com/nosmoke/rewrite-wizard/HEAD/src/RewriteWizard/icon.png" width="32" height="32" alt=""> ReWrite Wizard
 
@@ -30,3 +30,11 @@ A web app in Hebrew that suggests breakfast, lunch and dinner for the week from 
 A Hebrew companion web app for Swords & Wizardry (חרבות וכשפים) groups, with character sheets, an equipment shop, an adventure book, an adventure tracker and a dungeon map.
 
 **[Open the app](https://nosmoke.github.io/sw-party-app/)** (nothing to install) · [What's new](https://github.com/nosmoke/sw-party-app/releases/latest) · [Code](https://github.com/nosmoke/sw-party-app)
+
+## 🎬 Video Library Manager
+
+**In development, not released yet.**
+
+Organizes your own collection of movies, series and other videos. A Windows app will scan your folders, and a website will show the same library from anywhere, including your phone. The video files stay on your drives.
+
+[Follow the project](https://github.com/nosmoke/video-library-manager)
