@@ -31,10 +31,13 @@ A Hebrew companion web app for Swords & Wizardry (חרבות וכשפים) group
 
 **[Open the app](https://nosmoke.github.io/sw-party-app/)** (nothing to install) · [What's new](https://github.com/nosmoke/sw-party-app/releases/latest) · [Code](https://github.com/nosmoke/sw-party-app)
 
-## 🎬 Video Library Manager
+## <img src="https://raw.githubusercontent.com/nosmoke/video-library-manager/HEAD/apps/ui/public/icon-192.png" width="32" height="32" alt=""> Video Library Manager
 
-**In development, not released yet.**
+[![Windows app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.windows&prefix=v&label=Windows%20app&color=blue)](https://github.com/nosmoke/video-library-manager/releases/latest)
+[![Website version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.web&prefix=v&label=website&color=blue)](https://video-library-manager.web.app)
 
-Organizes your own collection of movies, series and other videos. A Windows app will scan your folders, and a website will show the same library from anywhere, including your phone. The video files stay on your drives.
+A Windows app and a website for organizing your own movies, series and other videos. The video files stay on your drives.
 
-[Follow the project](https://github.com/nosmoke/video-library-manager)
+This is an early version: signing in works, and scanning folders comes next. For now, only my own Google account can sign in.
+
+**[Get the Windows app](https://github.com/nosmoke/video-library-manager/releases/latest)** · **[Open the website](https://video-library-manager.web.app)** · [Roadmap](https://github.com/nosmoke/video-library-manager/blob/main/ROADMAP.md) · [Code](https://github.com/nosmoke/video-library-manager)
