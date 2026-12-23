@@ -33,8 +33,8 @@ A Hebrew companion web app for Swords & Wizardry (חרבות וכשפים) group
 
 ## <img src="https://raw.githubusercontent.com/nosmoke/video-library-manager/HEAD/apps/ui/public/icon-192.png" width="32" height="32" alt=""> Video Library Manager
 
-[![Windows app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.windows&prefix=v&label=Windows%20app&color=blue)](https://github.com/nosmoke/video-library-manager/releases/latest)
-[![Website version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.web&prefix=v&label=website&color=blue)](https://video-library-manager.web.app)
+[![Windows app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.windows&prefix=v&label=Windows%20app&color=orange)](https://github.com/nosmoke/video-library-manager/releases/latest)
+[![Website version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.web&prefix=v&label=website&color=orange)](https://video-library-manager.web.app)
 
 A Windows app and a website for organizing your own movies, series and other videos. The video files stay on your drives.
 
