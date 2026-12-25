@@ -7,7 +7,7 @@ Apps I built with Claude's help. The version badges and download links always sh
 [![Latest version](https://img.shields.io/github/v/release/nosmoke/rewrite-wizard?label=version)](https://github.com/nosmoke/rewrite-wizard/releases/latest)
 [![Release date](https://img.shields.io/github/release-date/nosmoke/rewrite-wizard?label=released)](https://github.com/nosmoke/rewrite-wizard/releases/latest)
 
-Fix, rewrite and translate text in any Windows app, using your own Claude or ChatGPT account. Select some text, press Ctrl+Shift+Space and choose what you want done.
+Fix, rewrite and translate text in any Windows app, using your own Claude or ChatGPT account. Select some text, press Ctrl+Shift+Space and choose what you want done. It can also suggest corrections while you write in Chrome, Edge, Notepad, Word and WhatsApp, if you turn that on.
 
 **[Download the installer](https://github.com/nosmoke/rewrite-wizard/releases/latest/download/RewriteWizard-win-Setup.exe)** (64-bit Windows 10 or 11) · [What's new](https://github.com/nosmoke/rewrite-wizard/releases/latest) · [Guide and code](https://github.com/nosmoke/rewrite-wizard)
 
@@ -35,10 +35,10 @@ A Hebrew companion web app for Swords & Wizardry (חרבות וכשפים) group
 
 [![Windows app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.windows&prefix=v&label=Windows%20app&color=orange)](https://github.com/nosmoke/video-library-manager/releases/latest)
 [![Website version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnosmoke%2Fvideo-library-manager%2Fmain%2Fversions.json&query=%24.web&prefix=v&label=website&color=orange)](https://video-library-manager.web.app)
-[![Release date](https://img.shields.io/github/release-date-pre/nosmoke/video-library-manager?display_date=published_at&label=released)](https://github.com/nosmoke/video-library-manager/releases)
+[![Release date](https://img.shields.io/github/last-commit/nosmoke/video-library-manager?path=versions.json&display_timestamp=committer&label=released)](https://github.com/nosmoke/video-library-manager/releases)
 
-A Windows app and a website for organizing your own movies, series and other videos. The video files stay on your drives.
+A Windows app and a website for your own movies, series, music videos and other videos. The Windows app scans your folders, Claude helps identify what it finds, and you browse it all as posters, on the PC or on your phone. It remembers what you watched and where you stopped, has a profile for each viewer, and shows which episodes are missing. The video files stay on your drives.
 
-This is an early version: signing in works, and scanning folders comes next. For now, only my own Google account can sign in.
+For now, only my own Google account can sign in.
 
-**[Get the Windows app](https://github.com/nosmoke/video-library-manager/releases/latest)** · **[Open the website](https://video-library-manager.web.app)** · [Roadmap](https://github.com/nosmoke/video-library-manager/blob/main/ROADMAP.md) · [Code](https://github.com/nosmoke/video-library-manager)
+**[Get the Windows app](https://github.com/nosmoke/video-library-manager/releases/latest)** · **[Open the website](https://video-library-manager.web.app)** · [What's new](https://github.com/nosmoke/video-library-manager/releases/latest) · [Roadmap](https://github.com/nosmoke/video-library-manager/blob/main/ROADMAP.md) · [Code](https://github.com/nosmoke/video-library-manager)
